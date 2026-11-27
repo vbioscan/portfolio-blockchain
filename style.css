@@ -1,0 +1,66 @@
+:root {
+  --primary-color: #0d6efd;
+  --accent-color: #00d4ff;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Navbar con efecto cristal */
+.bg-dark-glass {
+  background-color: rgba(18, 20, 23, 0.85);
+  backdrop-filter: blur(10px);
+}
+
+/* Degradado para textos destacados */
+.text-primary-gradient {
+  background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Sección Hero */
+.hero-section {
+  padding-top: 80px;
+  background: radial-gradient(circle at top right, rgba(13, 110, 253, 0.12), transparent 50%);
+}
+
+.avatar-wrapper img {
+  max-width: 280px;
+  transition: transform 0.3s ease;
+}
+
+.avatar-wrapper img:hover {
+  transform: scale(1.03);
+}
+
+/* Línea divisoria bajo títulos */
+.divider {
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+  border-radius: 2px;
+}
+
+/* Efecto hover en tarjetas */
+.card-hover {
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  border-color: rgba(13, 110, 253, 0.6) !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Enlaces sociales */
+.social-link {
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.social-link:hover {
+  color: var(--accent-color) !important;
+  transform: translateY(-2px);
+}
