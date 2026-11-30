@@ -22,14 +22,14 @@ const listaDocumentos = [
     videoUrl: "" // Sustituye por el enlace embed de tu vídeo
   },
   {
-    id: 2,
-    titulo: "Informe 02: Implementación de Blockchain en Python",
+   id: 2,
+    titulo: "Informe 02: Interoperabilidad en Blockchain",
     fecha: "Noviembre 2026",
-    categoria: "Desarrollo & Criptografía",
-    resumen: "Documentación del desarrollo de una cadena de bloques desde cero con SHA-256, Proof of Work, firmas digitales ECDSA, mempool y control de doble gasto.",
+    categoria: "Blockchain",
+    resumen: "Prueba de video.",
     archivoUrl: "documentos/informe-blockchain-python.pdf",
     videoTipo: "youtube",
-    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Sustituye por tu vídeo
+    videoUrl: "https://youtu.be/SnhKnAVEFi8" // Sustituye por tu vídeo
   },
   {
     id: 3,
