@@ -1,115 +1,324 @@
 <!DOCTYPE html>
-<html data-bs-theme="dark" lang="es">
-  <head>
-    <meta content="text/html; charset=UTF-8" http-equiv="content-type">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tu Nombre | Portfolio Profesional</title>
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vicente Biosca Navas | Portfolio y Documentación Técnica</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar-principal" data-bs-offset="85">
 
-      rel="stylesheet">
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap"
-
-      rel="stylesheet">
-    <!-- CSS Personalizado -->
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body data-bs-spy="scroll" data-bs-target="#navbar-principal" data-bs-offset="80">
-    <!-- NAVEGACIÓN -->
-    <nav id="navbar-principal" class="navbar navbar-expand-lg fixed-top navbar-dark bg-dark-glass border-bottom border-secondary border-opacity-25">
-      <div class="container"> <a class="navbar-brand fw-bold text-primary-gradient"
-
-          href="http://localhost/portfolio/#inicio">&lt;Vicente Biosca Navas
-          /&gt;</a> <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-
-          data-bs-target="#menuNav" aria-controls="menuNav" aria-expanded="false"
-
-          aria-label="Alternar navegación"> <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="menuNav">
-          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
-            <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
-            <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
-            <li class="nav-item"><a class="nav-link" href="#habilidades">Retos y
-                documentos</a></li>
-          </ul>
-        </div>
+  <!-- BARRA DE NAVEGACIÓN -->
+  <nav id="navbar-principal" class="navbar navbar-expand-lg fixed-top navbar-dark bg-dark-glass border-bottom border-secondary border-opacity-25">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary-gradient" href="#inicio">&lt;vicente /&gt;</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav" aria-controls="menuNav" aria-expanded="false" aria-label="Alternar menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+          <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#retos">Retos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#documentos">Documentos</a></li>
+        </ul>
       </div>
-    </nav>
-    <!-- HERO / INICIO -->
-    <header id="inicio" class="hero-section d-flex align-items-center min-vh-100">
-      <div class="container text-center text-lg-start">
-        <div class="row align-items-center gy-5">
-          <div class="col-lg-7"> <span class="badge rounded-pill bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 px-3 py-2 mb-3">
-              Disponible para nuevos proyectos </span>
-            <h1 class="display-4 fw-bold mb-3"> Hola, soy Vicente Biosca Navas<span
+    </div>
+  </nav>
 
-                class="text-primary-gradient"></span> </h1>
-            <h2 class="h4 text-secondary fw-normal mb-4"> Profesional de TI
-              &amp; Aprendiendo a ser un Especialista en Tecnología Blockchain </h2>
-            <p class="lead text-body-secondary mb-4"> Aprendo a construir
-              arquitecturas descentralizadas, contratos inteligentes seguros y
-              aplicaciones web eficientes enfocadas en resolver problemas
-              reales. </p>
-            <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
-              <a href="#proyectos" class="btn btn-primary btn-lg px-4"> Ver
-                Retos y documentos </a> <a href="#contacto" class="btn btn-outline-light btn-lg px-4">
-                Contactar </a> </div>
-            <!-- Redes Sociales -->
-            <div class="mt-4 pt-2 d-flex gap-3 justify-content-center justify-content-lg-start fs-4">
-            </div>
+  <!-- 1. SECCIÓN INICIO -->
+  <header id="inicio" class="hero-section d-flex align-items-center min-vh-100">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-7 text-center text-lg-start">
+          <span class="badge rounded-pill bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 px-3 py-2 mb-3">
+            Portfolio Técnico &amp; Aprendizaje Continuo
+          </span>
+          <h1 class="display-4 fw-bold mb-3">
+            Hola, soy <span class="text-primary-gradient">Vicente Biosca Navas</span>
+          </h1>
+          <p class="lead text-body-secondary mb-4">
+            Bienvenido a mi espacio personal en GitHub. Aquí comparto mi evolución profesional, los retos técnicos que voy superando y los informes documentados con soporte audiovisual de cada proyecto.
+          </p>
+          <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+            <a href="#documentos" class="btn btn-primary btn-lg px-4">
+              <i class="bi bi-file-earmark-richtext me-2"></i>Ver Documentos e Informes
+            </a>
+            <a href="#retos" class="btn btn-outline-light btn-lg px-4">
+              <i class="bi bi-trophy me-2"></i>Explorar Retos
+            </a>
           </div>
-          <div class="col-lg-5 text-center">
-            <div class="avatar-wrapper mx-auto">
-              <!-- Sustituye esta URL por tu foto en assets/foto.jpg --> <img src="https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fes.pngtree.com%2Ffree-png-vectors%2Fhombres-de-mediana-edad&opi=89978449;biosca&amp;size=320&amp;background=0d6efd&amp;color=fff&amp;bold=true"
-
-                alt="Foto de perfil" class="img-fluid rounded-circle shadow-lg border border-3 border-primary">
-            </div>
+          <div class="mt-4 pt-2 d-flex gap-3 justify-content-center justify-content-lg-start fs-4">
+            <a href="https://github.com/vbioscan" target="_blank" class="text-secondary social-link" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="https://linkedin.com/in/vbioscan" target="_blank" class="text-secondary social-link" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="mailto:vbioscan@gmail.com" class="text-secondary social-link" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-5 text-center">
+          <div class="avatar-wrapper mx-auto">
+            <img src="https://ui-avatars.com/api/?name=Vicente+Biosca+Navas&size=320&background=0d6efd&color=fff&bold=true" alt="Foto de perfil" class="img-fluid rounded-circle shadow-lg border border-3 border-primary">
           </div>
         </div>
       </div>
-    </header>
-    <!-- SOBRE MÍ -->
-    <section id="sobre-mi" class="py-5 bg-body-tertiary">
-      <div class="container py-4">
-        <div class="row justify-content-center">
-          <div class="col-lg-8 text-center">
-            <h2 class="fw-bold mb-3">Sobre mí</h2>
-            <p class="text-body-secondary fs-5 mb-4"> Soy un apasionado por la
-              ingeniería de software y de los sistemas informáticos así como de
-              la seguridad, la criptografía aplicada y los sistemas
-              distribuidos, con una experiencia de más de 30 años en este
-              sector. Me especializo integración de sistemas y en desarrollar
-              soluciones limpias, escalables y bien documentadas, combinando
-              desarrollo tradicional con ecosistemas Web3. </p>
-            <div class="row g-3 text-start mt-2">
-              <div class="col-md-6">
-                <div class="p-3 rounded bg-dark border border-secondary border-opacity-25">
-                  <strong>Ubicación:</strong> Madrid, España </div>
+    </div>
+  </header>
+
+  <!-- 2. SECCIÓN SOBRE MÍ -->
+  <section id="sobre-mi" class="py-5 bg-body-tertiary">
+    <div class="container py-4">
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          <div class="text-center mb-4">
+            <h2 class="fw-bold">Sobre mí</h2>
+            <div class="divider mx-auto"></div>
+          </div>
+          <div class="card bg-dark border-secondary border-opacity-25 p-4 p-md-5 shadow-sm">
+            <p class="fs-5 text-body-secondary mb-4">
+              Soy un profesional de TI con más de 35 años de experiencia enfocado en la Gestión y arquitectura de sistemas y la resolución práctica de problemas mediante software y tecnologías emergentes como <strong>Blockchain</strong>.
+            </p>
+            <p class="text-body-secondary mb-4">
+              Este repositorio sirve como bitácora estructurada: documento cada investigación, análisis técnico y prueba de concepto mediante informes detallados acompañados de demostraciones en vídeo.
+            </p>
+            <div class="row g-3 pt-2">
+              <div class="col-md-4">
+                <div class="p-3 rounded bg-body-tertiary border border-secondary border-opacity-25 h-100">
+                  <div class="text-primary fs-4 mb-1"><i class="bi bi-cpu"></i></div>
+                  <h3 class="h6 fw-bold mb-1">Enfoque Técnico</h3>
+                  <small class="text-secondary">Análisis de arquitecturas, seguridad y desarrollo práctico.</small>
+                </div>
               </div>
-              <div class="col-md-6">
-                <div class="p-3 rounded bg-dark border border-secondary border-opacity-25">
-                  <strong>Idiomas:</strong> Español, Inglés </div>
+              <div class="col-md-4">
+                <div class="p-3 rounded bg-body-tertiary border border-secondary border-opacity-25 h-100">
+                  <div class="text-primary fs-4 mb-1"><i class="bi bi-journal-check"></i></div>
+                  <h3 class="h6 fw-bold mb-1">Documentación</h3>
+                  <small class="text-secondary">Redacción de informes estructurados y replicables.</small>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="p-3 rounded bg-body-tertiary border border-secondary border-opacity-25 h-100">
+                  <div class="text-primary fs-4 mb-1"><i class="bi bi-camera-video"></i></div>
+                  <h3 class="h6 fw-bold mb-1">Divulgación</h3>
+                  <small class="text-secondary">Explicaciones visuales y demos en vídeo de cada entrega.</small>
+                </div>
               </div>
             </div>
           </div>
         </div>
       </div>
-    </section>
-    <!-- CONTACTO -->
-    <!-- FOOTER -->
-    <footer class="py-4 border-top border-secondary border-opacity-25 text-center text-secondary small">
-      <div class="container">
-        <p class="mb-0">© <span id="year"></span> Tu Nombre. Alojado en GitHub
-          Pages.</p>
+    </div>
+  </section>
+
+  <!-- 3. SECCIÓN RETOS -->
+  <section id="retos" class="py-5">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Retos y Objetivos</h2>
+        <div class="divider mx-auto mb-3"></div>
+        <p class="text-body-secondary">Desafíos técnicos planteados, hitos alcanzados y aprendizaje práctico</p>
       </div>
-    </footer>
-    <!-- Bootstrap 5 JS Bundle -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- JS Personalizado -->
-    <script src="script.js"></script>
-  </body>
+
+      <div class="row g-4">
+        <!-- Reto 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 bg-body-tertiary border-secondary border-opacity-25 card-hover">
+            <div class="card-body p-4 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-warning bg-opacity-25 text-warning border border-warning border-opacity-25">
+                  <i class="bi bi-hourglass-split me-1"></i>En curso
+                </span>
+                <small class="text-secondary">Reto #01</small>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Arquitectura Blockchain desde cero</h3>
+              <p class="text-body-secondary small flex-grow-1">
+                Implementar en Python una cadena de bloques funcional con consenso Proof of Work, mempool de transacciones, firmas digitales ECDSA y prevención de doble gasto.
+              </p>
+              <div class="mt-3">
+                <div class="d-flex justify-content-between small text-secondary mb-1">
+                  <span>Progreso</span>
+                  <span>70%</span>
+                </div>
+                <div class="progress" style="height: 6px;">
+                  <div class="progress-bar bg-warning" role="progressbar" style="width: 70%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reto 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 bg-body-tertiary border-secondary border-opacity-25 card-hover">
+            <div class="card-body p-4 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-info bg-opacity-25 text-info border border-info border-opacity-25">
+                  <i class="bi bi-flag me-1"></i>Próximo
+                </span>
+                <small class="text-secondary">Reto #02</small>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Análisis y simulación de una red Blockchain</h3>
+              <p class="text-body-secondary small flex-grow-1">
+                Análisis y simulación de funcionamiento de una red de Blockchain Legendaria
+              </p>
+              <div class="mt-3">
+                <div class="d-flex justify-content-between small text-secondary mb-1">
+                  <span>Progreso</span>
+                  <span>0%</span>
+                </div>
+                <div class="progress" style="height: 6px;">
+                  <div class="progress-bar bg-warning" role="progressbar" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reto 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 bg-body-tertiary border-secondary border-opacity-25 card-hover">
+            <div class="card-body p-4 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-info bg-opacity-25 text-info border border-info border-opacity-25">
+                  <i class="bi bi-flag me-1"></i>Próximo
+                </span>
+                <small class="text-secondary">Reto #03</small>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Investigación de una criptomoneda</h3>
+              <p class="text-body-secondary small flex-grow-1">
+                Investigación de una criptomoneda.
+              </p>
+              <div class="mt-3">
+                <div class="d-flex justify-content-between small text-secondary mb-1">
+                  <span>Progreso</span>
+                  <span>0%</span>
+                </div>
+                <div class="progress" style="height: 6px;">
+                  <div class="progress-bar bg-info" role="progressbar" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reto 4 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 bg-body-tertiary border-secondary border-opacity-25 card-hover">
+            <div class="card-body p-4 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-info bg-opacity-25 text-info border border-info border-opacity-25">
+                  <i class="bi bi-flag me-1"></i>Próximo
+                </span>
+                <small class="text-secondary">Reto #04</small>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Creación de un smart contract básico </h3>
+              <p class="text-body-secondary small flex-grow-1">
+                Creación de un smart contract básico.
+              </p>
+              <div class="mt-3">
+                <div class="d-flex justify-content-between small text-secondary mb-1">
+                  <span>Progreso</span>
+                  <span>0%</span>
+                </div>
+                <div class="progress" style="height: 6px;">
+                  <div class="progress-bar bg-info" role="progressbar" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reto 5 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 bg-body-tertiary border-secondary border-opacity-25 card-hover">
+            <div class="card-body p-4 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-info bg-opacity-25 text-info border border-info border-opacity-25">
+                  <i class="bi bi-flag me-1"></i>Próximo
+                </span>
+                <small class="text-secondary">Reto #05</small>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Desarrollo de una estrategia de negocio</h3>
+              <p class="text-body-secondary small flex-grow-1">
+                Desarrollo de una estrategia de negocio basada en Blockchain.
+              </p>
+              <div class="mt-3">
+                <div class="d-flex justify-content-between small text-secondary mb-1">
+                  <span>Progreso</span>
+                  <span>0%</span>
+                </div>
+                <div class="progress" style="height: 6px;">
+                  <div class="progress-bar bg-info" role="progressbar" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SECCIÓN DOCUMENTOS (INFORMES + VÍDEOS) -->
+  <section id="documentos" class="py-5 bg-body-tertiary">
+    <div class="container py-4">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Documentos e Informes</h2>
+        <div class="divider mx-auto mb-3"></div>
+        <p class="text-body-secondary">Repositorio de informes entregados con su correspondiente presentación o demostración en vídeo</p>
+
+        <!-- Buscador y filtro rápido -->
+        <div class="row justify-content-center mt-4 g-2">
+          <div class="col-md-5">
+            <div class="input-group">
+              <span class="input-group-text bg-dark border-secondary border-opacity-25"><i class="bi bi-search"></i></span>
+              <input type="text" id="buscador-docs" class="form-control bg-dark border-secondary border-opacity-25" placeholder="Buscar informe por título o tema...">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contenedor donde script.js inyecta automáticamente las tarjetas de documentos -->
+      <div class="row g-4 mt-2" id="contenedor-documentos"></div>
+    </div>
+  </section>
+
+  <!-- MODAL PARA REPRODUCIR VÍDEO DE CADA INFORME -->
+  <div class="modal fade" id="modalVideo" tabindex="-1" aria-labelledby="modalVideoLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-dark border-secondary">
+        <div class="modal-header border-secondary border-opacity-25">
+          <h5 class="modal-title fw-bold" id="modalVideoLabel">Vídeo del Informe</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body p-0">
+          <div class="ratio ratio-16x9" id="contenedor-reproductor">
+            <!-- El iframe o etiqueta video se inserta dinámicamente aquí -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="py-4 border-top border-secondary border-opacity-25 text-center text-secondary small">
+    <div class="container">
+      <p class="mb-0">&copy; <span id="year"></span> Tu Nombre · Publicado en GitHub Pages</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Base de datos de tus informes y vídeos -->
+  <script src="datos-documentos.js"></script>
+  <!-- Lógica de la página -->
+  <script src="script.js"></script>
+</body>
 </html>
