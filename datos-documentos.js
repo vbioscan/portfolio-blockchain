@@ -29,7 +29,7 @@ const listaDocumentos = [
     resumen: "Prueba de video.",
     archivoUrl: "documentos/informe-blockchain-python.pdf",
     videoTipo: "youtube",
-    videoUrl: "https://youtu.be/SnhKnAVEFi8" // Sustituye por tu vídeo
+    videoUrl: "https://youtu.be/embed/SnhKnAVEFi8" 
   },
   {
     id: 3,
