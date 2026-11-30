@@ -17,19 +17,19 @@ const listaDocumentos = [
     fecha: "Noviembre 2026",
     categoria: "Investigación",
     resumen: "Análisis técnico estructurado sobre el problema de los silos aislados, soluciones actuales (Chainlink CCIP, Cosmos IBC, Polkadot XCM), tendencias ZK e impacto en la adopción institucional.",
-    archivoUrl: "documentos/informe-interoperabilidad-Blockchain.pdf",
+    archivoUrl: "documentos/informe-interoperabilidad.pdf",
     videoTipo: "",
-    videoUrl: "" // Sustituye por el enlace embed de tu vídeo
+    videoUrl: ""
   },
   {
-   id: 2,
+    id: 2,
     titulo: "Informe 02: Interoperabilidad en Blockchain",
     fecha: "Noviembre 2026",
     categoria: "Blockchain",
     resumen: "Prueba de video.",
     archivoUrl: "documentos/informe-blockchain-python.pdf",
     videoTipo: "youtube",
-    videoUrl: "www.youtube.com/embed/SnhKnAVEFi8" 
+    videoUrl: "https://www.youtube.com/embed/SnhKnAVEFi8"
   },
   {
     id: 3,
@@ -38,7 +38,7 @@ const listaDocumentos = [
     categoria: "Investigación",
     resumen: "Estudio comparativo entre descentralización, seguridad y escalabilidad, analizando soluciones de Capa 2 (Rollups) y fragmentación (Sharding).",
     archivoUrl: "documentos/informe-trilema.pdf",
-    videoTipo: "", // Ejemplo de informe que aún no tiene vídeo subido
+    videoTipo: "",
     videoUrl: ""
   }
 ];
