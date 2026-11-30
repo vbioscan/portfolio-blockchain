@@ -17,7 +17,7 @@ const listaDocumentos = [
     fecha: "Noviembre 2026",
     categoria: "Investigación",
     resumen: "Análisis técnico estructurado sobre el problema de los silos aislados, soluciones actuales (Chainlink CCIP, Cosmos IBC, Polkadot XCM), tendencias ZK e impacto en la adopción institucional.",
-    archivoUrl: "documentos/informe-interoperabilidad-blockchain.pdf",
+    archivoUrl: "documentos/informe-interoperabilidad-Blockchain.pdf",
     videoTipo: "",
     videoUrl: ""
   },
