@@ -15,7 +15,7 @@ const listaDocumentos = [
     id: 1,
     titulo: "Informe 01: Interoperabilidad en Blockchain",
     fecha: "Noviembre 2026",
-    categoria: "Blockchain",
+    categoria: "Investigación",
     resumen: "Análisis técnico estructurado sobre el problema de los silos aislados, soluciones actuales (Chainlink CCIP, Cosmos IBC, Polkadot XCM), tendencias ZK e impacto en la adopción institucional.",
     archivoUrl: "documentos/Informe sobre Interoperabilidad en Blockchain.pdf",
     videoTipo: "",
